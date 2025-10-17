@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Emily Coffee — Home</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-warm text-espresso mobile-pad">
+
+<nav class="fixed w-full z-30 bg-transparent transition-colors duration-300" id="siteNav">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/coffee.jpg" alt="Emily Coffee" class="w-10 h-10 rounded-full object-cover border p-1">
+        <span class="font-semibold text-lg text-espresso">Emily Coffee</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="md:hidden">
+        <button id="mobileMenuBtn" aria-label="Toggle menu" class="p-2 rounded border">
+          <svg class="w-6 h-6 text-espresso" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden px-4 pb-4 pt-2 bg-cream/80 backdrop-blur">
+    <a href="index.html" class="block py-2 nav-link">Home</a>
+    <a href="about.html" class="block py-2 nav-link">About</a>
+    <a href="menu.html" class="block py-2 nav-link">Menu</a>
+    <a href="contact.html" class="block py-2 nav-link">Contact</a>
+  </div>
+</nav>
+
+<main class="pt-24">
+  <!-- Hero -->
+  <header class="relative">
+    <div class="absolute inset-0">
+      <img src="assets/coffee6.jpg" alt="Hero" class="w-full h-96 object-cover brightness-90">
+      <div class="absolute inset-0 hero-overlay"></div>
+    </div>
+    <div class="relative max-w-6xl mx-auto px-4 py-24 flex items-center">
+      <div class="md:w-1/2">
+        <h1 class="text-4xl md:text-5xl font-bold">Warm cups, quiet moments.</h1>
+        <p class="mt-4 small-muted">Handcrafted coffee and simple treats in a cozy corner of the neighborhood.</p>
+        <div class="mt-6 flex gap-4">
+          <a href="menu.html" class="button-warm inline-block">See Menu</a>
+          <a href="contact.html" class="px-4 py-2 border rounded inline-block small-muted">Visit Us</a>
+        </div>
+        <div class="mt-6 flex gap-3 items-center">
+          <span class="tag">Locally Roasted</span>
+          <span class="tag">Seasonal</span>
+        </div>
+      </div>
+      <div class="hidden md:block md:w-1/2">
+        <img src="assets/coffee2.jpg" alt="Latte" class="w-full rounded-xl shadow-lg object-cover card-hover">
+      </div>
+    </div>
+  </header>
+
+  <!-- Featured -->
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-semibold">Featured</h2>
+    <p class="small-muted mt-2">Our picks for the week.</p>
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-lg card-hover">
+        <img src="assets/coffee3.jpg" class="w-full h-44 object-cover rounded">
+        <h3 class="mt-4 font-semibold">Morning Latte</h3>
+        <p class="small-muted mt-2">$3.75 — Smooth and warm.</p>
+      </div>
+      <div class="p-6 bg-white rounded-lg card-hover">
+        <img src="assets/coffee4.jpg" class="w-full h-44 object-cover rounded">
+        <h3 class="mt-4 font-semibold">Cold Brew</h3>
+        <p class="small-muted mt-2">$3.50 — Slow steeped for clarity.</p>
+      </div>
+      <div class="p-6 bg-white rounded-lg card-hover">
+        <img src="assets/coffee5.jpg" class="w-full h-44 object-cover rounded">
+        <h3 class="mt-4 font-semibold">House Blend</h3>
+        <p class="small-muted mt-2">$2.75 — Balanced and sweet.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit & Story -->
+  <section class="bg-cream/60 py-12">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row gap-8">
+      <div class="md:w-1/2 p-6">
+        <h2 class="text-2xl font-semibold">Visit Us</h2>
+        <p class="small-muted mt-2">123 Brew Lane — Open daily 7am – 5pm</p>
+        <a href="contact.html" class="mt-4 inline-block button-warm">Get Directions</a>
+      </div>
+      <div class="md:w-1/2 p-6">
+        <h2 class="text-2xl font-semibold">A simple story</h2>
+        <p class="small-muted mt-2">We started out wanting one honest cup. We roast and brew with care to make every cup warm and deliberate.</p>
+        <a href="about.html" class="inline-block mt-4 text-sm small-muted">Read more →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bg-cream border-t mt-12">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-gray-600">
+    <p>© 2025 Emily Coffee — Handcrafted with love.</p>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

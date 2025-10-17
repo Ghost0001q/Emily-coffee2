@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>About — Emily Coffee</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-warm text-espresso mobile-pad">
+
+<nav class="fixed w-full z-30 bg-transparent transition-colors duration-300" id="siteNav">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/coffee.jpg" alt="Emily Coffee" class="w-10 h-10 rounded-full object-cover border p-1">
+        <span class="font-semibold text-lg text-espresso">Emily Coffee</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="md:hidden">
+        <button id="mobileMenuBtn" aria-label="Toggle menu" class="p-2 rounded border">
+          <svg class="w-6 h-6 text-espresso" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden px-4 pb-4 pt-2 bg-cream/80 backdrop-blur">
+    <a href="index.html" class="block py-2 nav-link">Home</a>
+    <a href="about.html" class="block py-2 nav-link">About</a>
+    <a href="menu.html" class="block py-2 nav-link">Menu</a>
+    <a href="contact.html" class="block py-2 nav-link">Contact</a>
+  </div>
+</nav>
+
+<main class="pt-24 max-w-4xl mx-auto px-4 py-12">
+  <header class="mb-8">
+    <h1 class="text-3xl font-bold">About Emily Coffee</h1>
+    <p class="small-muted mt-2">A quiet corner for good coffee and kinder conversations.</p>
+  </header>
+
+  <section class="grid md:grid-cols-2 gap-6 items-center">
+    <img src="assets/coffee2.jpg" alt="Cozy cafe" class="w-full rounded-lg object-cover shadow-lg">
+    <div>
+      <h3 class="text-xl font-semibold">Our Values</h3>
+      <p class="small-muted mt-3">Quality over quantity — we care for sourcing, roasting, and serving with intention.</p>
+      <ul class="mt-4 list-disc list-inside small-muted">
+        <li>Quality beans roasted in small batches</li>
+        <li>Friendly service and calm atmosphere</li>
+        <li>Sustainability & local relationships</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="mt-12 bg-white rounded-lg p-6 shadow-sm">
+    <h3 class="text-xl font-semibold">Our Story in Numbers</h3>
+    <div class="mt-6 grid grid-cols-3 gap-4 text-center">
+      <div>
+        <div class="text-3xl stat" data-target="8">0</div>
+        <div class="small-muted">Years Roasting</div>
+      </div>
+      <div>
+        <div class="text-3xl stat" data-target="12500">0</div>
+        <div class="small-muted">Cups Served</div>
+      </div>
+      <div>
+        <div class="text-3xl stat" data-target="42">0</div>
+        <div class="small-muted">Local Partners</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mt-12">
+    <h3 class="text-xl font-semibold">Meet the Team</h3>
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-4 bg-white rounded-lg text-center card-hover">
+        <img src="assets/maya.jpg" class="w-24 h-24 rounded-full mx-auto object-cover">
+        <h4 class="mt-4 font-semibold">Maya — Head Barista</h4>
+        <p class="small-muted mt-1">Latte artist & morning smiles</p>
+      </div>
+      <div class="p-4 bg-white rounded-lg text-center card-hover">
+        <img src="assets/john.jpg" class="w-24 h-24 rounded-full mx-auto object-cover">
+        <h4 class="mt-4 font-semibold">Jon — Roaster</h4>
+        <p class="small-muted mt-1">Keeps the beans singing</p>
+      </div>
+      <div class="p-4 bg-white rounded-lg text-center card-hover">
+        <img src="assets/Lina.jpg" class="w-24 h-24 rounded-full mx-auto object-cover">
+        <h4 class="mt-4 font-semibold">Lina — Pastry</h4>
+        <p class="small-muted mt-1">Bakes simple treats daily</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bg-cream border-t mt-12">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-gray-600">
+    <p>© 2025 Emily Coffee — Handcrafted with love.</p>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

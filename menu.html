@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Menu — Emily Coffee</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-warm text-espresso mobile-pad">
+
+<nav class="fixed w-full z-30 bg-transparent transition-colors duration-300" id="siteNav">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/coffee.jpg" alt="Emily Coffee" class="w-10 h-10 rounded-full object-cover border p-1">
+        <span class="font-semibold text-lg text-espresso">Emily Coffee</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="md:hidden">
+        <button id="mobileMenuBtn" aria-label="Toggle menu" class="p-2 rounded border">
+          <svg class="w-6 h-6 text-espresso" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden px-4 pb-4 pt-2 bg-cream/80 backdrop-blur">
+    <a href="index.html" class="block py-2 nav-link">Home</a>
+    <a href="about.html" class="block py-2 nav-link">About</a>
+    <a href="menu.html" class="block py-2 nav-link">Menu</a>
+    <a href="contact.html" class="block py-2 nav-link">Contact</a>
+  </div>
+</nav>
+
+<main class="pt-24 max-w-5xl mx-auto px-4 py-12">
+  <h1 class="text-3xl font-bold">Menu</h1>
+  <p class="small-muted mt-2">Sample drinks — crafted simply.</p>
+
+  <div class="mt-6 flex gap-3 items-center">
+    <a href="#" data-filter="all" class="px-3 py-2 rounded tag" data-filter>All</a>
+    <a href="#" data-filter="hot" class="px-3 py-2 rounded small-muted" data-filter>Hot Drinks</a>
+    <a href="#" data-filter="cold" class="px-3 py-2 rounded small-muted" data-filter>Cold Drinks</a>
+    <a href="#" data-filter="pastry" class="px-3 py-2 rounded small-muted" data-filter>Pastries</a>
+  </div>
+
+  <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="p-6 bg-white rounded-lg menu-card" data-cat="hot">
+      <h3 class="font-semibold">Espresso <span class="small-muted">— $2.50</span></h3>
+      <p class="small-muted mt-2">Intense shot of pure coffee.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg menu-card" data-cat="hot">
+      <h3 class="font-semibold">Cappuccino <span class="small-muted">— $3.50</span></h3>
+      <p class="small-muted mt-2">Equal parts espresso, steamed milk, and foam.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg menu-card" data-cat="hot">
+      <h3 class="font-semibold">Latte <span class="small-muted">— $3.75</span></h3>
+      <p class="small-muted mt-2">Smooth milk-forward espresso drink.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg menu-card" data-cat="hot">
+      <h3 class="font-semibold">Mocha <span class="small-muted">— $4.00</span></h3>
+      <p class="small-muted mt-2">Chocolate sweetness with espresso and milk.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg menu-card" data-cat="cold">
+      <h3 class="font-semibold">Cold Brew <span class="small-muted">— $3.50</span></h3>
+      <p class="small-muted mt-2">Slow steeped for clarity.</p>
+    </div>
+    <div class="p-6 bg-white rounded-lg menu-card" data-cat="pastry">
+      <h3 class="font-semibold">Almond Croissant <span class="small-muted">— $2.75</span></h3>
+      <p class="small-muted mt-2">Buttery and flaky.</p>
+    </div>
+  </div>
+
+  <section class="mt-12 p-6 bg-white rounded-lg">
+    <h3 class="text-lg font-semibold">Today's Special</h3>
+    <div class="mt-4 flex items-center gap-4">
+      <img src="assets/coffee5.jpg" class="w-28 h-20 object-cover rounded">
+      <div>
+        <h4 class="font-semibold">Honey Latte</h4>
+        <p class="small-muted">Honey, steamed milk, espresso — limited.</p>
+      </div>
+      <div class="ml-auto tag">Seasonal</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bg-cream border-t mt-12">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-gray-600">
+    <p>© 2025 Emily Coffee — Handcrafted with love.</p>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

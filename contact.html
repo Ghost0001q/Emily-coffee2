@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contact — Emily Coffee</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-warm text-espresso mobile-pad">
+
+<nav class="fixed w-full z-30 bg-transparent transition-colors duration-300" id="siteNav">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/coffee.jpg" alt="Emily Coffee" class="w-10 h-10 rounded-full object-cover border p-1">
+        <span class="font-semibold text-lg text-espresso">Emily Coffee</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="md:hidden">
+        <button id="mobileMenuBtn" aria-label="Toggle menu" class="p-2 rounded border">
+          <svg class="w-6 h-6 text-espresso" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="mobileMenu" class="md:hidden hidden px-4 pb-4 pt-2 bg-cream/80 backdrop-blur">
+    <a href="index.html" class="block py-2 nav-link">Home</a>
+    <a href="about.html" class="block py-2 nav-link">About</a>
+    <a href="menu.html" class="block py-2 nav-link">Menu</a>
+    <a href="contact.html" class="block py-2 nav-link">Contact</a>
+  </div>
+</nav>
+
+<main class="pt-24 max-w-4xl mx-auto px-4 py-12">
+  <h1 class="text-3xl font-bold">Contact</h1>
+  <p class="small-muted mt-2">Have a question? Send us a message.</p>
+
+  <div class="mt-6 grid md:grid-cols-2 gap-6">
+    <form id="contactForm" class="p-6 bg-white rounded-lg">
+      <label class="block">
+        <span class="text-gray-700">Name</span>
+        <input type="text" name="name" class="mt-1 block w-full input" placeholder="Your name" required>
+      </label>
+      <label class="block mt-4">
+        <span class="text-gray-700">Email</span>
+        <input type="email" name="email" class="mt-1 block w-full input" placeholder="you@example.com" required>
+      </label>
+      <label class="block mt-4">
+        <span class="text-gray-700">Message</span>
+        <textarea name="message" rows="5" class="mt-1 block w-full input" placeholder="Write your message..." required></textarea>
+      </label>
+      <div class="mt-4">
+        <button type="submit" class="button-warm">Send Message</button>
+      </div>
+    </form>
+
+    <div class="p-6 bg-white rounded-lg">
+      <h3 class="font-semibold">Visit Us</h3>
+      <p class="small-muted mt-2">123 Brew Lane — Neighborhood Coffee Spot</p>
+      <p class="small-muted">Open daily 7am – 5pm</p>
+
+      <div class="mt-4">
+        <h4 class="font-semibold">Find us</h4>
+        <div class="mt-2">
+          <!-- Map placeholder -->
+          <img src="assets/coffee.jpg" class="w-full h-40 object-cover rounded">
+        </div>
+        <div class="mt-4 flex gap-3">
+          <a href="#" aria-label="Instagram" class="small-muted">Instagram</a>
+          <a href="#" aria-label="Facebook" class="small-muted">Facebook</a>
+          <a href="#" aria-label="X" class="small-muted">X</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="bg-cream border-t mt-12">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-gray-600">
+    <p>© 2025 Emily Coffee — Handcrafted with love.</p>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
